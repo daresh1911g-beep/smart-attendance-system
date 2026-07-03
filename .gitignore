@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+venv/
+.env
+.env.*
+
+# Python tooling
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.build/
+
+# Logs
+logs/
+*.log
+
+# Docker
+*.pem
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
